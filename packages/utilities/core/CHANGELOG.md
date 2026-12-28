@@ -1,5 +1,30 @@
 # @zag-js/utils
 
+## 2.0.0-next.10
+
+### Patch Changes
+
+- [#3905](https://github.com/chakra-ui/zag/pull/3905)
+  [`34349f9`](https://github.com/chakra-ui/zag/commit/34349f96b35d4f118b85ab13a0fe815c55e6e5e3) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Fix `formatDate` using `timeZone` only for the zone
+  name, and not for the date and time.
+
+- [#3905](https://github.com/chakra-ui/zag/pull/3905)
+  [`b6fd1a6`](https://github.com/chakra-ui/zag/commit/b6fd1a6a85d4d18dc03dbc889dd5ff72e6ea84b2) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Fix `highlightWord` highlighting only part of a word
+  when a shorter query that starts it is listed first.
+
+- [#3905](https://github.com/chakra-ui/zag/pull/3905)
+  [`05cde7b`](https://github.com/chakra-ui/zag/commit/05cde7bd702e223c96d1ee5e91297eec5a92c156) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Show invalid dates as `Invalid Date` in the JSON tree
+  instead of throwing.
+
+  - Fix the JSON tree throwing on a `stack` property that isn't a string.
+
+  - Fix the JSON tree throwing on objects whose `constructor` is named like a typed array.
+
+  - Fix the JSON tree throwing on map keys without a prototype, and on React element props that can't become a string.
+
 ## 2.0.0-next.9
 
 ### Patch Changes

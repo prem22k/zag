@@ -1,5 +1,14 @@
 # @zag-js/presence
 
+## 2.0.0-next.10
+
+### Patch Changes
+
+- Updated dependencies [[`b4f2628`](https://github.com/chakra-ui/zag/commit/b4f2628a8b0f27c6913689d97dd7afb859f9cf63)]:
+  - @zag-js/dom-query@2.0.0-next.10
+  - @zag-js/core@2.0.0-next.10
+  - @zag-js/types@2.0.0-next.10
+
 ## 2.0.0-next.9
 
 ### Patch Changes
