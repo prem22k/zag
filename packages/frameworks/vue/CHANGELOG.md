@@ -1,5 +1,20 @@
 # @zag-js/vue
 
+## 1.50.0
+
+### Patch Changes
+
+- [#3913](https://github.com/chakra-ui/zag/pull/3913)
+  [`b3d6f66`](https://github.com/chakra-ui/zag/commit/b3d6f66deed6f3f4f4dcfe145d1d6396f5f10f05) Thanks
+  [@segunadebayo](https://github.com/segunadebayo)! - - Fix tracked effects running before Vue updates the DOM, so
+  effects that measure it when a prop changes no longer read the old layout.
+- Updated dependencies [[`592f53f`](https://github.com/chakra-ui/zag/commit/592f53fd04be5549d9f755f51357ed97831b542e),
+  [`f71cbaf`](https://github.com/chakra-ui/zag/commit/f71cbafb230d5abdd46af6ee84fb2c9e98897911)]:
+  - @zag-js/utils@1.50.0
+  - @zag-js/core@1.50.0
+  - @zag-js/store@1.50.0
+  - @zag-js/types@1.50.0
+
 ## 1.49.5
 
 ### Patch Changes

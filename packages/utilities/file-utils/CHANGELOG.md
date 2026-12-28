@@ -1,5 +1,21 @@
 # @zag-js/file-utils
 
+## 1.50.0
+
+### Patch Changes
+
+- [#3851](https://github.com/chakra-ui/zag/pull/3851)
+  [`18f8365`](https://github.com/chakra-ui/zag/commit/18f83650e4a6516089d23af288013b951285e7b2) Thanks
+  [@fazal-bhinder](https://github.com/fazal-bhinder)! - - Fix `accept` ignoring `application/*` and `font/*` in a list,
+  and rejecting every file for `*/*`.
+  - Fix `accept` letting in files of an unknown type when it has a blank entry, like a trailing comma.
+
+- [`89a8d28`](https://github.com/chakra-ui/zag/commit/89a8d284550b429d01c71ddfcf2f999e40f7ea1e) Thanks
+  [@segunadebayo](https://github.com/segunadebayo)! - - Add file types for `docm`, `key`, `msg`, `numbers`, `pages`,
+  `pptm`, `sql`, `vcf` and `xlsm` files, used when the browser reports none.
+- Updated dependencies [[`28bea6a`](https://github.com/chakra-ui/zag/commit/28bea6afa4595196bb51918ac43c466f1cc70f58)]:
+  - @zag-js/i18n-utils@1.50.0
+
 ## 1.49.5
 
 ### Patch Changes

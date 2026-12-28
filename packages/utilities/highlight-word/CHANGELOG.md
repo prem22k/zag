@@ -1,5 +1,14 @@
 # @zag-js/highlight-word
 
+## 1.50.0
+
+### Patch Changes
+
+- [#3858](https://github.com/chakra-ui/zag/pull/3858)
+  [`1771fa7`](https://github.com/chakra-ui/zag/commit/1771fa70e0b85adc0b31230ab678d82b6f411cc4) Thanks
+  [@romespancer](https://github.com/romespancer)! - - Fix `highlightWord` highlighting only part of a word when a
+  shorter query that starts it is listed first.
+
 ## 1.49.5
 
 No changes in this release.

@@ -1,5 +1,18 @@
 # @zag-js/json-tree-utils
 
+## 1.50.0
+
+### Patch Changes
+
+- [#3911](https://github.com/chakra-ui/zag/pull/3911)
+  [`f477425`](https://github.com/chakra-ui/zag/commit/f47742593229a757f4593770f15a867204615ef2) Thanks
+  [@seifeddineamireche](https://github.com/seifeddineamireche)! - - Show objects without a prototype as plain objects
+  instead of throwing.
+
+  - Show invalid dates as `Invalid Date` instead of throwing.
+
+  - Fix the accessible description throwing on a `stack` property that isn't a string.
+
 ## 1.49.5
 
 No changes in this release.
